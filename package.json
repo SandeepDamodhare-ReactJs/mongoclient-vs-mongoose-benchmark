@@ -1,0 +1,17 @@
+{
+  "name": "mongoclient-vs-mongoose-benchmark",
+  "version": "1.0.0",
+  "description": "Empirical benchmark comparing MongoClient vs. Mongoose (standard & .lean()) across CRUD operations, execution time, CPU load, and memory usage in Node.js.",
+  "main": "src/benchmark.js",
+  "type": "module",
+  "scripts": {
+    "bench": "node --expose-gc src/benchmark.js",
+    "report": "node src/report.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.10.0",
+    "mongoose": "^8.8.0"
+  },
+  "author": "Prof. Sandeep B. Damodhare",
+  "license": "MIT"
+}
